@@ -1,0 +1,5 @@
+{
+  "name": "Cybernetic Core Visualizer",
+  "description": "A dynamic 3D visualization of a machine's core, reacting to real-time simulated events like bug bounties and code commits with vibrant light and energy effects.",
+  "requestFramePermissions": []
+}
